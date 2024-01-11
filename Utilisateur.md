@@ -17,7 +17,13 @@ Bienvenue sur le wiki officiel du projet Ylover. Cette ressource vise à fournir
 Ylover est est un site de rencontre inter campus. Le bute de Ylover est de pouvoir faire des rencontre que sa sois au sein de Ynov Campus Nantes ou même dans les autres Ynov Campus. Avec Ylover tu peux faire des rencontre peut importe ta filière.
 
 Les personnes ayant bosser sur Ylover :
-* `Maxime Fuzeau`
+* `Maxime Fuzeau` => Front/Backend
+* `Emeric Barotin` => Serveur/backend
+*  `Evan Le Bourhis` => Front
+## Installation
+* Cloner le lien du Github
+* ouvrer un terminal et faite cette commande `npm install sqlite3`
+* dans le terminal en bash faite cette commande `node serveur.js` pour lancer le serveur
 ## Fonctionnalités
 
 * `Profils utilisateur avec photos et description`
