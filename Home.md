@@ -12,3 +12,7 @@ Bienvenue sur le wiki officiel du projet Ylover. Cette ressource vise à fournir
 4. `Architecture du Code`
 5. `Fonctionnalités`
 6. `Problèmes Connus`
+
+## Description du Projet
+
+Ylover est est un site de rencontre inter campus. Le bute de Ylover est de pouvoir faire des rencontre que sa sois au sein de Ynov nantes
