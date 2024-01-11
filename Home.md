@@ -11,3 +11,4 @@ Bienvenue sur le wiki officiel du projet Ylover. Cette ressource vise à fournir
 3. `Contribuer au Projet`
 4. `Architecture du Code`
 5. `Fonctionnalités`
+6. `Problèmes Connus`
