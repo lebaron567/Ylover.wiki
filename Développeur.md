@@ -21,7 +21,7 @@ Les personnes ayant travailler sur Ylover :
 *  `Evan Le Bourhis` => Front
 ## Installation
 * Cloner le lien du Github
-* ouvrer un terminal et faite cette commande `npm install sqlite3`
+* ouvrer un terminal et faite ces commandes `npm install sqlite3` et `npm install node-localstorage`
 * dans le terminal en bash faite cette commande `node serveur.js` pour lancer le serveur
 ## Fonctionnalités
 
