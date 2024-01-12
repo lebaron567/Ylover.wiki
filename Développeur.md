@@ -39,9 +39,49 @@ Pour effectuer ce projet nous avons utilisé comme technologie HTML CSS et Javas
 voici l'arborescence des fichier : 
 
 ```
-> ls
-auth.php                             front/   node_modules/  package-lock.json  script/     ylover.db
-drawSQL-mysql-export-2024-01-08.sql  like.js  package.json   README.md          serveur.js  ylover.sqbpro
+.
+├── README.md
+├── drawSQL-mysql-export-2024-01-08.sql
+├── front
+│   ├── asset
+│   │   ├── css
+│   │   │   ├── discover_likes.css
+│   │   │   ├── index.css
+│   │   │   ├── matchs.css        
+│   │   │   ├── myProfil.css      
+│   │   │   └── profil.css        
+│   │   ├── img
+│   │   │   ├── compass.png
+│   │   │   ├── couple.png
+│   │   │   ├── favicon.ico
+│   │   │   ├── fresque_rvb_couleur_repeat.svg
+│   │   │   ├── instagram.png
+│   │   │   ├── john.jpg
+│   │   │   ├── like.png
+│   │   │   ├── like2.png
+│   │   │   ├── logo.png
+│   │   │   ├── logo_ynov_campus_blanc.svg
+│   │   │   ├── more.png
+│   │   │   ├── snap.png
+│   │   │   └── user.png
+│   │   └── js
+│   │       ├── main.js
+│   │       └── wordRandom.js
+│   └── html
+│       ├── discover.html
+│       ├── index.html
+│       ├── likes.html
+│       ├── matchs.html
+│       ├── myProfil.html
+│       └── profil.html
+├── like.js
+├── package-lock.json
+├── package.json
+├── script
+│   └── conection .js
+├── serveur.js
+├── ylover.db
+└── ylover.sqbpro
 ```
 * `Serveur.js` : 
 
