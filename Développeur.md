@@ -13,7 +13,7 @@ Bienvenue sur le wiki officiel du projet Ylover. Cette ressource vise à fournir
 
 ## Description du Projet
 
-Ylover est est un site de rencontre inter campus. Le bute de Ylover est de pouvoir faire des rencontre que sa sois au sein de Ynov Campus Nantes ou même dans les autres Ynov Campus. Avec Ylover tu peux faire des rencontre peut importe ta filière.
+Ylover est est un site de rencontre inter campus. Le bute de Ylover est de pouvoir faire des rencontre que sa sois au sein de Ynov Campus Nantes ou même dans les autres Ynov Campus. Avec Ylover tu peux faire des rencontre peut importe ta filière. Dans la page d'accueil tu retrouvera des profils aléatoire que tu pourra matcher mais choisi bien le profil que tu veut liker car il y a que 2 like par jours. Au bout de 7 jours vous aurez un bonus quotidien qui sera un superlike vous pourrez accéder directement aux réseaux sociaux de la personne   
 
 Les personnes ayant bosser sur Ylover :
 * `Maxime Fuzeau` => Front/Backend
