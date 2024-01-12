@@ -151,6 +151,8 @@ const requestListener = async function (req, res) {
   }
 };
 ```
+> [!NOTE]
+> La partie routeur du serveur
 * `wordRandom.js`
 
 ```
