@@ -36,7 +36,7 @@ Les personnes ayant travailler sur Ylover :
 ## Partie Technique
 Pour effectuer ce projet nous avons utilisé comme technologie HTML CSS et Javascript. Pour le backend nous avons utilisé NodeJs et pour le front nous avons utilisé HTML et CSS.
 
-voici l'arborescence des fichier : 
+Voici l'arborescence des fichier : 
 
 ```
 .
