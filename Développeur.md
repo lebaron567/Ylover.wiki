@@ -115,11 +115,12 @@ const requestListener = async function (req, res) {
       filePath = path.join(__dirname, "front", "html", "index.html");
       break;
     case "/discover":
-      filePath = path.join(__dirname, 'front', "html", 'discover.html');
-      await donner(req, res, filePath)
+      filePath = path.join(__dirname, "front", "html", "discover.html");
+      await donner(req, res, filePath);
       break;
     case "/matchs":
       filePath = path.join(__dirname, "front", "html", "matchs.html");
+      await donner(req, res, filePath);
       break;
     case "/likes":
       filePath = path.join(__dirname, "front", "html", "likes.html");
@@ -132,6 +133,10 @@ const requestListener = async function (req, res) {
       break;
     case "/myProfil":
       filePath = path.join(__dirname, "front", "html", "myProfil.html");
+      if (req.method === "POST") {
+        dataSend(req, res, filePath);
+        return;
+      }
       break;
     default:
       filePath = path.join(__dirname, "front", req.url);
@@ -139,7 +144,7 @@ const requestListener = async function (req, res) {
 
   if (req.method === "POST" && req.url === "/login") {
     // Si c'est une requête POST à /login, traitez-la ici
-    handleLogin(req, res);
+    await handleLogin(req, res);
   } else {
     // Sinon, servez le fichier statique comme d'habitude
     serveStaticFile(filePath, res);
