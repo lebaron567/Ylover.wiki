@@ -47,10 +47,11 @@ voici l'arborescence des fichier :
 │   │   ├── css
 │   │   │   ├── discover_likes.css
 │   │   │   ├── index.css
-│   │   │   ├── matchs.css        
-│   │   │   ├── myProfil.css      
-│   │   │   └── profil.css        
+│   │   │   ├── matchs.css
+│   │   │   ├── myProfil.css
+│   │   │   └── profil.css
 │   │   ├── img
+│   │   │   ├── check.png
 │   │   │   ├── compass.png
 │   │   │   ├── couple.png
 │   │   │   ├── favicon.ico
@@ -74,15 +75,19 @@ voici l'arborescence des fichier :
 │       ├── matchs.html
 │       ├── myProfil.html
 │       └── profil.html
-├── like.js
 ├── package-lock.json
 ├── package.json
+├── scratch
+│   └── idUser
 ├── script
-│   └── conection .js
+│   ├── conection .js
+│   ├── like.js
+│   └── profilRecovery.js
 ├── serveur.js
 ├── ylover.db
 └── ylover.sqbpro
 ```
+
 * `Serveur.js` : 
 
 dans le fichier `serveur.js` vous pouvez trouver cette fonction qui initialise toutes les pages html 
