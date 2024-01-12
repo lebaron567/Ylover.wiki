@@ -1,4 +1,4 @@
-# Wiki Ylover
+# Wiki Ylover Développeur
 
 ## Introduction
 
@@ -32,5 +32,6 @@ Les personnes ayant bosser sur Ylover :
 * `Mot du jour a placer dans une discussion`
 
 ## Partie Technique
-Pour effectuer se projet nous avons utiliser comme technologie HTML CSS et Javascript. Pour le Backend nous avons utiliser NodeJs et pour le Front nous avons utiliser HTML et CSS. 
+Pour effectuer se projet nous avons utiliser comme technologie HTML CSS et Javascript. Pour le Backend nous avons utiliser NodeJs et pour le Front nous avons utiliser HTML et CSS.
+
 
