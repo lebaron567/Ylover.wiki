@@ -87,10 +87,25 @@ voici l'arborescence des fichier :
 ├── ylover.db
 └── ylover.sqbpro
 ```
+* `/Front `
+
+Dans se dossier il y a tout les page html
+
+* `/asset`
+
+dans se dossier il y a tout les fichier image,css et les script js pour le front
+
+* `/scratch`
+
+ces le dossier qui se créer avec le localstorage de node js. Il sert juste a sauvegarder l'id de l'utilisateur lors de sa connexion 
+
+* `/script`
+
+dans se dossier il y a tout les script back relier au serveur
 
 * `Serveur.js` : 
 
-dans le fichier `serveur.js` vous pouvez trouver cette fonction qui initialise toutes les pages html 
+dans le fichier `serveur.js` sert a déployer le front et le back sur le localhost. Vous pouvez trouver cette fonction qui initialise toutes les pages html 
 
 ```
 const requestListener = async function (req, res) {
