@@ -34,7 +34,7 @@ Les personnes ayant travailler sur Ylover :
 - [x] `Mot du jour a placer dans une discussion`
 
 ## Partie Technique
-Pour effectuer se projet nous avons utiliser comme technologie HTML CSS et Javascript. Pour le Backend nous avons utiliser NodeJs et pour le Front nous avons utiliser HTML et CSS.
+Pour effectuer ce projet nous avons utilisé comme technologie HTML CSS et Javascript. Pour le backend nous avons utilisé NodeJs et pour le front nous avons utilisé HTML et CSS.
 
 voici l'arborescence des fichier : 
 
@@ -45,7 +45,7 @@ drawSQL-mysql-export-2024-01-08.sql  like.js  package.json   README.md          
 ```
 * `Serveur.js` : 
 
-dans le fichier `serveur.js` vous pouvez trouver cette fonction qui initialise toute les pages html 
+dans le fichier `serveur.js` vous pouvez trouver cette fonction qui initialise toutes les pages html 
 
 ```
 const requestListener = async function (req, res) {
@@ -103,7 +103,7 @@ button.addEventListener("click", () => {
 
 ```
 > [!NOTE]
-> Le lien est une api qui génère des mots aléatoire 
+> Le lien est une api qui génère des mots aléatoires 
 
 * `discover.html`
 
@@ -196,4 +196,4 @@ button.addEventListener("click", () => {
         </script>
 ```
 > [!NOTE]
-> se script permet d'afficher les données de la base de données sur la page html et de boucler les cards 
+> Ce script permet d'afficher les données de la base de données sur la page html et de boucler les cards
