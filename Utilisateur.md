@@ -15,7 +15,7 @@ Bienvenue sur le wiki officiel du projet Ylover. Cette ressource vise à fournir
 
 Ylover est est un site de rencontres inter campus. Le but de Ylover est de pouvoir faire des rencontres que ce sois au sein de Ynov Campus Nantes ou même dans les autres Ynov Campus. Avec Ylover tu peux faire des rencontres peu importe ta filière. Dans la page d'accueil tu retrouveras des profils aléatoires que tu pourras matché mais choisi bien le profil que tu veux liker car il n'y a que 2 like par jour. Au bout de 7 jours de connexion consécutifs vous recevrez un bonus / super-like que vous pourrez utiliser pour accéder directement aux réseaux sociaux de la personne choisie.
 
-Les personnes ayant travailler sur Ylover :
+Les personnes ayant travaillé sur Ylover :
 * `Maxime Fuzeau` => Front/Backend
 * `Emeric Barotin` => Serveur/backend
 *  `Evan Le Bourhis` => Front
